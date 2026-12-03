@@ -1,14 +1,14 @@
 context:
   version: "2.2.0"
-  build: 13
+  build: 14
 
 package:
   name: ceres-solver
   version: ${{ version }}
 
 source:
-  url: http://ceres-solver.org/ceres-solver-${{ version }}.tar.gz
-  sha256: 48b2302a7986ece172898477c3bcd6deb8fb5cf19b3327bc49969aad4cede82d
+  url: https://github.com/ceres-solver/ceres-solver/archive/refs/tags/${{ version }}.tar.gz
+  sha256: 12efacfadbfdc1bbfa203c236e96f4d3c210bed96994288b3ff0c8e7c6f350d4
   patches:
     - fix-eigen5.patch
     - 0001-Set-CMAKE_CUDA_ARCHITECTURES-depending-on-CUDAToolki.patch
